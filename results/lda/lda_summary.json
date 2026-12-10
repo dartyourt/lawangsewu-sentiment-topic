@@ -1,0 +1,8 @@
+{
+  "documents": 2763,
+  "dictionary_size": 1010,
+  "k_selected": 6,
+  "selected_seed": 45,
+  "mean_c_v": 0.6762093060945792,
+  "sentiment_source": "majority_label_unique_text"
+}

@@ -1,0 +1,4 @@
+unit,train_n,test_n,cv_macro_f1_mean,cv_macro_f1_sd,test_accuracy,test_macro_f1,test_macro_precision,test_macro_recall,confusion_matrix,labels,parameters_used,tfidf,analysis,n_documents,n_train,n_test,accuracy,macro_f1
+unique_clean_text_with_majority_label,2496.0,624.0,0.6042810186788888,0.01601615722592868,0.7852564102564102,0.6226986015367758,0.6626838277468052,0.5958714314090828,"[[32, 5, 35], [3, 39, 47], [23, 21, 419]]","['NEGATIF', 'NETRAL', 'POSITIF']","{'n_estimators': 850, 'learning_rate': 0.05, 'num_leaves': 45, 'max_depth': 8, 'random_state': 42, 'n_jobs': -1, 'verbosity': -1}","{'ngram_range': [1, 2], 'min_df': 3, 'max_df': 0.9, 'sublinear_tf': True}",majority_at_least_3_primary,3120,,,,
+,,,,,,,,,,,,,majority_at_least_4,2926,2341.0,585.0,0.7863247863247863,0.6320570614522959
+,,,,,,,,,,,,,majority_at_least_5,2720,2176.0,544.0,0.7849264705882353,0.5799777520969415

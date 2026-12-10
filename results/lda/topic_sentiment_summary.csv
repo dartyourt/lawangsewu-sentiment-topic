@@ -1,0 +1,7 @@
+topic_number,document_support,top_terms,sentiment_source,negatif_count,negatif_percent,netral_count,netral_percent,positif_count,positif_percent
+1,732,tidak | masuk | kalau | tiket | banyak | jadi | foto | 20000 | banget | kesini,majority_label_unique_text,163,22.26775956284153,130,17.759562841530055,439,59.97267759562842
+2,484,tempat | bersih | parkir | sangat | bagus | baik | nyaman | wisata | lebih | awat,majority_label_unique_text,95,19.62809917355372,23,4.75206611570248,366,75.6198347107438
+3,354,lawang | sewu | bangun | sejarah | jadi | pintu | semarang | ribu | wisata | lebih,majority_label_unique_text,37,10.451977401129943,86,24.293785310734464,231,65.2542372881356
+4,244,place | building | historical | bagus | this | visit | history | kamu | old | architecture,majority_label_unique_text,36,14.754098360655737,37,15.163934426229508,171,70.08196721311475
+5,654,sejarah | tempat | bagus | bangun | foto | kereta | api | wisata | banyak | belanda,majority_label_unique_text,20,3.058103975535168,75,11.46788990825688,559,85.47400611620795
+6,295,semarang | kota | sejarah | wisata | tempat | kunjung | wajib | satu | salah | bangun,majority_label_unique_text,17,5.762711864406779,69,23.389830508474578,209,70.84745762711864

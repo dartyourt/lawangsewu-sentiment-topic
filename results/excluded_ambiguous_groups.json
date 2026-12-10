@@ -1,0 +1,50 @@
+[
+  {
+    "text_bersih":"sangat sejarah",
+    "votes":{
+      "NETRAL":5,
+      "POSITIF":5
+    },
+    "rows":2
+  },
+  {
+    "text_bersih":"ok baik",
+    "votes":{
+      "POSITIF":5,
+      "NETRAL":5
+    },
+    "rows":2
+  },
+  {
+    "text_bersih":"lawang sewu wisata sejarah kota semarang",
+    "votes":{
+      "POSITIF":5,
+      "NETRAL":5
+    },
+    "rows":2
+  },
+  {
+    "text_bersih":"heritage",
+    "votes":{
+      "POSITIF":10,
+      "NETRAL":10
+    },
+    "rows":4
+  },
+  {
+    "text_bersih":"rem",
+    "votes":{
+      "NETRAL":5,
+      "NEGATIF":5
+    },
+    "rows":2
+  },
+  {
+    "text_bersih":"kerenn",
+    "votes":{
+      "NEGATIF":5,
+      "POSITIF":5
+    },
+    "rows":2
+  }
+]

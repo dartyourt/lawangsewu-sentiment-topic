@@ -1,0 +1,13 @@
+{
+  "annotator_rows": 3432,
+  "unique_clean_texts": 3126,
+  "unique_majority_rows": 3120,
+  "excluded_ambiguous_groups": 6,
+  "excluded_ambiguous_rows": 14,
+  "label_counts": {
+    "POSITIF": 2236,
+    "NETRAL": 487,
+    "NEGATIF": 397
+  },
+  "xlsx_unique_label_mismatches": 2
+}
